@@ -102,13 +102,13 @@ seaborn
 
 ## 🔗 Demo
 
-👉 [เปิดแอป Streamlit](ใส่ลิงก์หลัง Deploy)
+👉 [เปิดแอป Streamlit]([ใส่ลิงก์หลัง Deploy](https://flight-delay-prediction-rcdsrd48rdsc7herfkf8xa.streamlit.app/))
 
 ---
 
 ## 👨‍💻 จัดทำโดย
 
-- ชื่อ: 
-- รหัสนักศึกษา: 
-- วิชา: 
-- อาจารย์: 
+- ชื่อ: ภัทรวดี โชควิสิฐกุล
+- รหัสนักศึกษา: 67160361
+- วิชา: Data Science and Data Mining   89022667
+
