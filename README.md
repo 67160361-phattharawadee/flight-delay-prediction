@@ -102,7 +102,7 @@ seaborn
 
 ## 🔗 Demo
 
-👉 [เปิดแอป Streamlit]((https://flight-delay-prediction-rcdsrd48rdsc7herfkf8xa.streamlit.app/))
+👉 [เปิดแอป Streamlit((https://flight-delay-prediction-rcdsrd48rdsc7herfkf8xa.streamlit.app/))]
 
 ---
 
